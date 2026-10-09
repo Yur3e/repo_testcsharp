@@ -22,22 +22,6 @@ O **Visite Jampa** reúne praias, cultura, artesanato e informações práticas 
 - Indicadores carregados localmente e animados.
 - Estilos organizados com tokens de design e componentes reutilizáveis.
 
-## Desenvolvimento
-
-```bash
-npm install
-npm run dev
-```
-
-## Qualidade e build
-
-```bash
-npm run lint
-npm run build
-```
-
-O comando de build é compatível com Windows e com ambientes Linux, como o Vercel.
-
 ## Organização
 
 - `js/app.js`: inicializa a aplicação.
